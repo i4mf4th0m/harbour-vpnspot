@@ -1,0 +1,24 @@
+{
+    "entries": [
+        {
+            "path": "system_settings/connectivity/vpnspot",
+            "type": "page",
+            "title": "VPN hotspot",
+            "icon": "image://theme/icon-m-wlan",
+            "params": {
+                "source": "/usr/share/jolla-settings/pages/vpnspot/VpnSpotPage.qml"
+            }
+        },
+        {
+            "path": "system_settings/connectivity/vpnspot/enable_switch",
+            "type": "custom",
+            "title": "VPN hotspot",
+            "icon": "image://theme/icon-m-wlan",
+            "params": {
+                "type": "grid",
+                "source": "/usr/share/jolla-settings/pages/vpnspot/VpnSpotSwitch.qml",
+                "settings_path": "system_settings/connectivity/vpnspot"
+            }
+        }
+    ]
+}
