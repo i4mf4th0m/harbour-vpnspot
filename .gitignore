@@ -1,1 +1,10 @@
 /local-test/
+/local-build/
+/codecomments/
+*.o
+*.moc
+/Makefile
+/.mb2/
+/RPMS/
+/documentation.list
+/harbour-vpnspotd

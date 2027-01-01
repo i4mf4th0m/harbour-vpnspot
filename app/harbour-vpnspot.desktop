@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=VPN hotspot
+Exec=harbour-vpnspot
+Icon=harbour-vpnspot
+
+[X-Sailjail]
+Sandboxing=Disabled

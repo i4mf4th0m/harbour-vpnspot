@@ -1,0 +1,11 @@
+[Unit]
+Description=VPN hotspot controller
+After=connman.service
+
+[Service]
+Type=dbus
+BusName=org.sailfishos.VpnSpot
+ExecStart=/usr/libexec/harbour-vpnspotd
+KillMode=mixed
+TimeoutStopSec=45
+UMask=0077

@@ -1,0 +1,5 @@
+[D-BUS Service]
+Name=org.sailfishos.VpnSpot
+Exec=/usr/libexec/harbour-vpnspotd
+User=root
+SystemdService=harbour-vpnspot.service
