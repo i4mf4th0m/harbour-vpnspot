@@ -3,6 +3,9 @@
 Sailfish OS settings for sharing an existing VPN with Wi-Fi hotspot clients,
 including while the phone itself is connected over Wi-Fi (STA+AP).
 
+VPNspot has been tested **only on the Jolla Phone 2026**. The maintainer
+tested all features of the 0.3 beta on that device and found no major bugs.
+
 Open **VPN hotspot** from the app grid. Connect the phone
 to Wi-Fi, leave the native hotspot off, and connect the desired VPN in
 Sailfish settings. Select that profile in the app. In the pull-down **Settings**
@@ -33,11 +36,13 @@ once to make it viewable.
 
 ## Build
 
-From the project directory inside the Sailfish Platform SDK, build for an
-installed target:
+The maintainer's current build target is `SailfishOS-5.0.0.62-aarch64`.
+From the project root inside the Sailfish Platform SDK, run:
 
 ```sh
-mb2 -t <target> build
+mb2 -t SailfishOS-5.0.0.62-aarch64 build
 ```
 
 The resulting RPM is placed under `RPMS/`.
+See [Project context](docs/project-context.md) for release decisions and
+previous build and packaging diagnostics.
